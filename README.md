@@ -16,3 +16,6 @@ This proof-of-concept serves as the foundation for several advanced features:
   - Request Download - SID `$34`
   - Transfer Data - SID `$36`
 - [ ] **Hardware Implementation**: Port the validated software to a real STM32 or ESP32 microcontroller to interact with a physical CAN bus.
+
+
+This project has been ported to hardware. See the final bare-metal implementation here: [[Link to New Repo](https://github.com/ArshDrago/STM32-BareMetal-UDS.git)]
